@@ -1,0 +1,18 @@
+# Build output
+out/
+bin/
+build/
+*.class
+*.jar
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Editor and OS
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
